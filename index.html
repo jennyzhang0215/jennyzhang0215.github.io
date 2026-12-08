@@ -1,259 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-    <title>Jiani Zhang</title>
-
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
-    <link href="css/font-awesome.min.css" rel="stylesheet">
-
-
-    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-    <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-    <![endif]-->
-  </head>
-
-  <body>
-    <div class="container" id="container">
-      <a href="https://github.com/jennyzhang0215" class="github-corner"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#FD6C6C; color:#fff; position: absolute; top: 0; border: 0; right: 0;"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>
-      <!-- Header -->
-      <div class="row">
-        <div class="col-sm-5">
-          <h1>Jiani Zhang</h1>
-          <h2>张佳妮</h2>
-          <h2></h2>
-        </div>
-        <div class="col-sm-7 personal-information">
-          <dl class="dl-horizontal">
-            <dt><i class="fa fa-home" aria-hidden="true"></i></dt>
-            <dd></dd>
-            <dd></dd>
-            <dd></dd>
-            <dt><i class="fa fa-envelope-o" aria-hidden="true"></i></dt>
-            <dd>jennyzhang0215 AT gmail DOT com</dd>
-            <dt><i class="fa fa-github-alt" aria-hidden="true"></i></dt>
-            <dd><a href="https://github.com/jennyzhang0215">My Github</a></dd>
-            <dt><i class="fa fa-google" aria-hidden="true"></i></dt>
-            <dd><a href="https://scholar.google.com/citations?user=CBmDAOEAAAAJ&hl=en">My Google Scholar</a></dd>
-          </dl>
-        </div>
-      </div>
-
-      <!-- Welcome Text -->
-      <div class="row-fluid content-header text-left">
-        <h2><strong>About Me</strong></h2>
-      </div>
-      <div class="row-fluid">
-        <p>
-          I'm currently a software engineer in <a href="https://techsysinfra.google/research/">AI and System Research Group at Google</a>.
-          
-          Before that, I was an applied scientist at AWS, where I led model development for analytics, tabular data, and graph ML.
-          
-          I obtained my Ph.D. degree in the <a href="https://www.cse.cuhk.edu.hk/en/">Department of Computer Science and Engineering</a> from
-        <a href="https://www.cuhk.edu.hk/">the Chinese University of Hong Kong</a> under the supervision of
-          <a href="https://www.cse.cuhk.edu.hk/irwin.king/">Prof. Irwin King</a> and received my B.E. degree from <a href="http://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>.          
-        </p>
-      </div>
-
-      <!-- Research Interest -->
-      <div class="row-fluid content-header text-left">
-        <h2><strong>Research Interest</strong></h2>
-      </div>
-      <div class="row">
-        <ul>
-          <li>Machine Learning and Deep Learning</li>
-          <li>LLM post-training</li>
-          <li>LLMs for Analytics</li>
-          <li>Graph Representation Learning</li>
-        </ul>
-      </div>
-
-      <!-- Working Experiences -->
-      <div class="row-fluid content-header text-left">
-        <h2><strong>Working Experiences</strong></h2>
-      </div>
-      <div class="row">
-        <ul>
-          <table style="width:100%">
-            <tr>
-              <td>2025.05 - Now</td>
-              <td>Software Engineer in Google Cloud</td> 
-              <td>CA, USA</td>
-            </tr>
-            <tr>
-              <td>2021.08 - 2025.05</td>
-              <td>Applied Scientist in AWS</td> 
-              <td>CA, USA</td>
-            </tr>
-            <tr>
-              <td>2020.12 - 2021.04</td>
-              <td>Applied Scientist in Tencent</td> 
-              <td>Shanghai, China</td>
-            </tr>
-          </table>
-        </ul>
-      </div>
-      
-      <!-- Selected Publications -->
-      <div class="row-fluid content-header text-left">
-        <h2><strong>Selected Publications</strong></h2>
-      </div>
-      <div class="row">
-        <ul>
-          <li class="publication">
-            <div class="publication-title">OmniMatch: Joinability Discovery in Data Products</div>
-            <div class="publication-author">Christos Koutras, <strong>Jiani Zhang</strong>, Xiao Qin, Chuan Lei, Vassilis Ioannidis, Christos Faloutsos, George Karypis, Asterios Katsifodimos</div>
-            <div class="publication-conf">Proceedings of the 51st International Conference on Very Large Data Bases (VLDB), 2025</div>
-            <div class="publication-link">
-              [<a href="https://www.vldb.org/pvldb/vol18/p4588-koutras.pdf">paper</a>]
-              [<a href="https://github.com/amazon-science/omnimatch">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">FeatPilot: Automatic feature augmentation on tabular data</div>
-            <div class="publication-author">Jiaming Liang, Chuan Lei, Xiao Qin, <strong>Jiani Zhang</strong>, Asterios Katsifodimos, Christos Faloutsos, Huzefa Rangwala</div>
-            <div class="publication-conf">Proceedings of the IEEE 41st International Conference on Data Engineering (ICDE), 2025</div>
-            <div class="publication-link">
-              [<a href="https://www.computer.org/csdl/proceedings-article/icde/2025/360300c148/26FZAGoHfKU">paper</a>]
-              [<a href="https://leichuan.github.io/files/icde25-slides.pdf">slides</a>]
-            </div>
-          </li>
-<!--           <li class="publication">
-            <div class="publication-title">CoverICL: Selective Annotation for In-Context Learning via Active Graph Coverage</div>
-            <div class="publication-author">Costas Mavromatis, Balasubramaniam Srinivasan, Zhengyuan Shen, <strong>Jiani Zhang</strong>, Huzefa Rangwala, Christos Faloutsos, George Karypis</div>
-            <div class="publication-conf">Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024</div>
-            <div class="publication-link">
-              [<a href="https://arxiv.org/abs/2402.17944">paper</a>]
-              [<a href="https://github.com/amazon-science/adaptive-in-context-learning">project page</a>]
-            </div>
-          </li> -->
-          <li class="publication">
-            <div class="publication-title">Large Language Models (LLMs) on Tabular Data: Prediction, Generation, and Understanding - A Survey</div>
-            <div class="publication-author">Xi Fang, Weijie Xu, Fiona Anting Tan, <strong>Jiani Zhang</strong>, Ziqing Hu, Yanjun Qi, Scott Nickleach, Diego Socolinsky, Srinivasan Sengamedu, Christos Faloutsos</div>
-            <div class="publication-conf">Transactions on Machine Learning Research (TMLR), 2024</div>
-            <div class="publication-link">
-              [<a href="https://aclanthology.org/2024.emnlp-main.1185/">paper</a>]
-              [<a href="https://github.com/tanfiona/LLM-on-Tabular-Data-Prediction-Table-Understanding-Data-Generation">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">OpenTab: Advancing Large Language Models as Open-domain Table Reasoners</div>
-            <div class="publication-author">Kezhi Kong, <strong>Jiani Zhang</strong>, Zhengyuan Shen, Balasubramaniam Srinivasan, Chuan Lei, Christos Faloutsos, Huzefa Rangwala, George Karypis</div>
-            <div class="publication-conf">International Conference on Learning Representations (ICLR), 2024</div>
-            <div class="publication-link">
-              [<a href="https://openreview.net/forum?id=Qa0ULgosc9">paper</a>]
-              [<a href="https://github.com/amazon-science/llm-open-domain-table-reasoner">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">Mixed-Type Tabular Data Synthesis with Score-based Diffusion in Latent Space</div>
-            <div class="publication-author">Hengrui Zhang, <strong>Jiani Zhang</strong>, Balasubramaniam Srinivasan, Zhengyuan Shen, Xiao Qin, Christos Faloutsos, Huzefa Rangwala, George Karypis</div>
-            <div class="publication-conf">International Conference on Learning Representations (ICLR), 2024 (Oral)</div>
-            <div class="publication-link">
-              [<a href="https://openreview.net/forum?id=4Ay23yeuz0">paper</a>]
-              [<a href="https://github.com/amazon-science/tabsyn">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">NameGuess: Column Name Expansion for Tabular Data</div>
-            <div class="publication-author"><strong>Jiani Zhang</strong>, Zhengyuan Shen, Balasubramaniam Srinivasan, Shen Wang, Huzefa Rangwala, George Karypis</div>
-            <div class="publication-conf">Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2023</div>
-            <div class="publication-link">
-              [<a href="https://aclanthology.org/2023.emnlp-main.820/">paper</a>]
-              [<a href="https://github.com/amazon-science/nameguess">project page</a>]
-            </div>
-          </li>
-<!--           <li class="publication">
-            <div class="publication-title">OrthoReg: Improving Graph-regularized MLPs via Orthogonality Regularization</div>
-            <div class="publication-author">Hengrui Zhang, Shen Wang, Vassilis N Ioannidis, Soji Adeshina, <strong>Jiani Zhang</strong>, Xiao Qin, Christos Faloutsos, Da Zheng, George Karypis, Philip S Yu</div>
-            <div class="publication-conf">33rd ACM International Conference on Information and Knowledge Management (CIKM), 2024</div>
-            <div class="publication-link">
-              [<a href="https://arxiv.org/abs/2302.00109">paper</a>]
-            </div>
-          </li> -->
-          <li class="publication">
-            <div class="publication-title">PaGE-Link: Path-based Graph Neural Network Explanation for Heterogeneous Link Prediction</div>
-            <div class="publication-author">Shichang Zhang, <strong>Jiani Zhang</strong>, Xiang Song, Soji Adeshina, Da Zheng, Christos Faloutsos, Yizhou Sun</div>
-            <div class="publication-conf">Proceedings of The Web Conference (WWW), 2023</div>
-            <div class="publication-link">
-              [<a href="https://dl.acm.org/doi/10.1145/3543507.3583511">paper</a>]
-              [<a href="https://github.com/amazon-science/page-link-path-based-gnn-explanation">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">MAGNN: Metapath Aggregated Graph Neural Network for Heterogeneous Graph Embedding</div>
-            <div class="publication-author">Xinyu Fu, <strong>Jiani Zhang</strong>, Ziqiao Meng, Irwin King</div>
-            <div class="publication-conf">Proceedings of The Web Conference (WWW), 2020</div>
-            <div class="publication-link">
-              [<a href="https://dl.acm.org/doi/abs/10.1145/3366423.3380297">paper</a>]
-              [<a href="https://github.com/cynricfu/MAGNN">project page</a>]
-            </div>
-          </li>
-          <li class="publication">
-            <div class="publication-title">STAR-GCN: Stacked and Reconstructed Graph Convolutional Networks for Recommender Systems</div>
-            <div class="publication-author"><strong>Jiani Zhang</strong>, Xingjian Shi, Shenglin Zhao, Irwin King</div>
-            <div class="publication-conf">Twenty-Eighth International Joint Conference on Artificial Intelligence (IJCAI), 2019.</div>
-            <div class="publication-link">
-              [<a href="https://www.ijcai.org/Proceedings/2019/0592.pdf">paper</a>]
-              [<a href="https://github.com/jennyzhang0215/STAR-GCN">project page</a>]
-            </div>
-          </li>
-<!--           <li class="publication">
-            <div class="publication-title">Title-Guided Encoding for Keyphrase Generation</div>
-            <div class="publication-author">Wang Chen, Yifan Gao, <strong>Jiani Zhang</strong>, Irwin King, Michael R Lyu</div>
-            <div class="publication-conf">The Thirty-Third AAAI Conference on Artificial Intelligence (AAAI), 2019.</div>
-            <div class="publication-link">
-              [<a href="https://ojs.aaai.org//index.php/AAAI/article/view/4587">paper</a>]
-            </div>
-          </li> -->
-          <li class="publication">
-            <div class="publication-title">GaAN: Gated Attention Networks for Learning on Large and Spatiotemporal Graphs</div>
-            <div class="publication-author"><strong>Jiani Zhang</strong>, Xingjian Shi, Junyuan Xie, Hao Ma, Irwin King, Dit-Yan Yeung</div>
-            <div class="publication-conf">The Conference on Uncertainty in Artificial Intelligence (UAI), 2018.</div>
-            <div class="publication-link">
-              [<a href="http://www.auai.org/uai2018/proceedings/papers/139.pdf">paper</a>]
-              [<a href="https://github.com/jennyzhang0215/GaAN">project page</a>]
-            </div>
-          </li>
-<!--           <li class="publication">
-            <div class="publication-title">Aspect-level Sentiment Classification with HEAT (HiErarchical ATtention) Network</div>
-            <div class="publication-author">Jiajun Cheng, Shenglin Zhao, <strong>Jiani Zhang</strong>, Irwin King, Xin Zhang, Hui Wang</div>
-            <div class="publication-conf">Proceedings of the 2017 ACM on Conference on Information and Knowledge Management (CIKM), 2017.</div>
-            <div class="publication-link">
-              [<a href="https://dl.acm.org/doi/abs/10.1145/3132847.3133037">paper</a>]
-            </div>
-          </li> -->
-          <li class="publication">
-            <div class="publication-title">Dynamic Key-Value Memory Networks for Knowledge Tracing</div>
-            <div class="publication-author"><strong>Jiani Zhang</strong>, Xingjian Shi, Irwin King, Dit-Yan Yeung</div>
-            <div class="publication-conf">Proceedings of the 26th International Conference on World Wide Web (WWW), 2017.</div>
-            <div class="publication-link">
-              [<a href="https://dl.acm.org/doi/abs/10.1145/3038912.3052580">paper</a>]
-              [<a href="https://github.com/jennyzhang0215/DKVMN">project page</a>]
-            </div>
-          </li>
-        </ul>
-      </div>
-
-     
-      <!-- Footer -->
-      <footer>
-        &copy; 2025 Jiani Zhang
-        <a href="#" onclick="javascript:window.print();">Print</a> | <a href="#top">To top <i class="icon-arrow-up"></i></a>
-      </footer>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiani Zhang is a software engineer at Google Cloud working on AI agents for data and analytics, including metadata reasoning, tool evolution, and agent evaluation.">
+  <meta name="color-scheme" content="light">
+  <title>Jiani Zhang · AI and data systems</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="./" aria-current="page">Jiani Zhang</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+        <a href="blog/">Technical Blogs</a>
+      </nav>
     </div>
+  </header>
 
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="js/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="js/bootstrap.min.js"></script>
-  </body>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="affiliation">Software Engineer · Google Cloud</p>
+          <h1 id="name">Jiani Zhang</h1>
+          <p class="chinese-name" lang="zh-Hans">张佳妮</p>
+          <p class="hero-deck">I build AI agents for data and analytics.</p>
+          <p class="hero-description">My research asks how agents can find the right data, reason over it, and reuse what they learn across analytical tasks.</p>
+          <div class="profile-links" aria-label="Profiles and contact">
+            <a href="https://scholar.google.com/citations?user=CBmDAOEAAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/jiani-zhang-431a4092">LinkedIn</a>
+            <a href="mailto:jennyzhang0215@gmail.com">Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="research" aria-labelledby="research-heading">
+      <div class="section-heading research-heading">
+        <h2 id="research-heading">Research</h2>
+        <p>I’m interested in how language-model agents work with structured data. My current work spans metadata reasoning for data discovery, unsupervised tool evolution, and evaluations grounded in realistic enterprise data. This builds on my earlier work in LLM post-training for analytics, tabular learning, and graph representation learning.</p>
+      </div>
+      <h3 class="subheading">Recent work</h3>
+      <div class="project-grid">
+        <article class="project">
+          <p class="project-topic"><span class="topic-dot"></span>Agent evaluation</p>
+          <h4>SynthCorp: A Platform for Creating Benchmarks for Data Agents</h4>
+          <p class="project-description">Simulates how business events create and update tables, documents, and catalog entries. The resulting data and simulation logs support realistic analytics tasks with verified solutions.</p>
+          <p class="project-meta">arXiv preprint · November 2026</p>
+          <div class="project-links">
+            <a href="https://arxiv.org/abs/2611.14765" aria-label="SynthCorp paper">Paper</a>
+            <a href="https://github.com/google/synthcorp" aria-label="SynthCorp benchmarks">Benchmarks</a>
+          </div>
+        </article>
+        <article class="project">
+          <p class="project-topic"><span class="topic-dot"></span>Tool evolution</p>
+          <h4>Unsupervised Tool Evolution for Coding Agents in Data-Lake Analytics</h4>
+          <p class="project-description">TEAL learns and refines a library of reusable tools and usage skills for coding agents that analyze data lakes, without requiring labeled answers.</p>
+          <p class="project-meta">arXiv preprint · October 2026</p>
+          <div class="project-links">
+            <a href="https://arxiv.org/abs/2610.27327" aria-label="Unsupervised Tool Evolution paper">Paper</a>
+          </div>
+        </article>
+        <article class="project">
+          <p class="project-topic"><span class="topic-dot"></span>Data discovery</p>
+          <h4>An Agentic Approach to Metadata Reasoning</h4>
+          <p class="project-description">The Metadata Reasoner combines table search with targeted metadata checks to select a small set of data sources sufficient for an analytical task.</p>
+          <p class="project-meta">arXiv preprint · April 2026</p>
+          <div class="project-links">
+            <a href="https://arxiv.org/abs/2604.20144" aria-label="Metadata Reasoning paper">Paper</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="publication-section" id="publications" aria-labelledby="publications-heading">
+      <div class="shell section">
+        <div class="section-heading split-heading">
+          <h2 id="publications-heading">Selected publications</h2>
+          <a class="inline-link" href="https://scholar.google.com/citations?user=CBmDAOEAAAAJ&amp;hl=en">Google Scholar profile</a>
+        </div>
+        <ul class="publication-list">
+          <li><span class="venue">NeurIPS · 2025</span><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/63ed15a46a143ff57484b38cd6b85d91-Abstract-Conference.html">MLZero: A Multi-Agent System for End-to-end Machine Learning Automation</a></li>
+          <li><span class="venue">VLDB · 2025</span><a href="https://www.vldb.org/pvldb/vol18/p4588-koutras.pdf">OmniMatch: Joinability Discovery in Data Products</a></li>
+          <li><span class="venue">ICLR · 2024</span><a href="https://openreview.net/forum?id=Qa0ULgosc9">OpenTab: Advancing Large Language Models as Open-domain Table Reasoners</a></li>
+          <li><span class="venue">EMNLP · 2023</span><a href="https://aclanthology.org/2023.emnlp-main.820/">NameGuess: Column Name Expansion for Tabular Data</a></li>
+          <li><span class="venue">WWW · 2020</span><a href="https://doi.org/10.1145/3366423.3380297">MAGNN: Metapath Aggregated Graph Neural Network for Heterogeneous Graph Embedding</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section shell about" id="about" aria-labelledby="about-heading">
+      <div class="about-copy">
+        <h2 id="about-heading">About</h2>
+        <p>I’m a software engineer at Google Cloud in the AI and System Research Group. Previously, I was an applied scientist at AWS, where I led model development for analytics, tabular data, and graph machine learning.</p>
+        <p>I earned my Ph.D. in Computer Science and Engineering at The Chinese University of Hong Kong, advised by Irwin King, and my B.E. at Shanghai Jiao Tong University.</p>
+      </div>
+      <div class="about-details">
+        <h3>Experience</h3>
+        <dl>
+          <div><dt>Google Cloud</dt><dd>Software Engineer</dd></div>
+          <div><dt>Amazon Web Services</dt><dd>Applied Scientist</dd></div>
+          <div><dt>Tencent</dt><dd>Applied Scientist</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="writing-section" aria-labelledby="writing-heading">
+      <div class="shell section writing-inner">
+        <div>
+          <h2 id="writing-heading">Technical Blogs</h2>
+          <p>A home for future technical notes on data agents, benchmarks, and lessons from building research systems.</p>
+        </div>
+        <a class="writing-link" href="blog/">Browse technical blogs</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>Jiani Zhang</span>
+      <nav aria-label="Profiles and contact">
+        <a href="https://scholar.google.com/citations?user=CBmDAOEAAAAJ&amp;hl=en">Scholar</a>
+        <a href="https://www.linkedin.com/in/jiani-zhang-431a4092">LinkedIn</a>
+        <a href="mailto:jennyzhang0215@gmail.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 </html>
