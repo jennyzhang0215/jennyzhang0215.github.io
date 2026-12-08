@@ -1,6 +1,6 @@
 .writing-hero {
-  background: #102735;
-  color: #fff;
+  background: var(--dark-surface);
+  color: var(--on-dark);
   padding: clamp(3.25rem, 9vw, 6rem) 0;
 }
 
@@ -15,7 +15,7 @@
 .writing-hero p {
   max-width: 38rem;
   margin: 1rem 0 0;
-  color: #d5e5e7;
+  color: var(--on-dark-muted);
   font-size: clamp(1.05rem, 2vw, 1.25rem);
 }
 
@@ -27,8 +27,8 @@
 .writing-empty {
   margin: 0;
   padding-block: 1.5rem;
-  border-top: 1px solid #cbd7d8;
-  color: #455e66;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
 }
 
 .writing-list {
@@ -39,12 +39,12 @@
 }
 
 .writing-list li {
-  border-top: 1px solid #cbd7d8;
+  border-top: 1px solid var(--line);
   padding-block: 1.45rem;
 }
 
 .writing-list li:last-child {
-  border-bottom: 1px solid #cbd7d8;
+  border-bottom: 1px solid var(--line);
 }
 
 .writing-list h2 {
@@ -57,7 +57,7 @@
 }
 
 .writing-date {
-  color: #455e66;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
@@ -73,7 +73,7 @@
 
 .article-heading {
   padding-block-end: 1.7rem;
-  border-bottom: 1px solid #cbd7d8;
+  border-bottom: 1px solid var(--line);
 }
 
 .article-heading h1 {
@@ -83,7 +83,6 @@
 .writing-back {
   display: inline-block;
   margin-block-end: 1.45rem;
-  color: #006450;
   text-underline-offset: 0.24em;
 }
 
@@ -93,7 +92,7 @@
 
 .article-summary {
   margin: 1rem 0 0;
-  color: #455e66;
+  color: var(--muted);
   font-size: 1.15rem;
 }
 
@@ -114,7 +113,6 @@
 }
 
 .article-body a {
-  color: #006450;
   text-decoration: underline;
   text-underline-offset: 0.22em;
 }
@@ -131,7 +129,7 @@
 .article-body :not(pre) > code {
   padding: 0.1em 0.25em;
   border-radius: 0.25em;
-  background: #eaf1f1;
+  background: var(--wash);
   font-size: 0.91em;
 }
 
@@ -139,8 +137,8 @@
   padding: 1.15rem;
   overflow-x: auto;
   border-radius: 0.4rem;
-  background: #102735;
-  color: #f5fbfb;
+  background: var(--dark-surface);
+  color: var(--on-dark);
   font-size: 0.96rem;
   line-height: 1.55;
 }
@@ -148,7 +146,7 @@
 .article-body blockquote {
   margin-inline: 0;
   padding-inline: 1rem 0;
-  border-left: 3px solid #88adaa;
+  border-left: 3px solid var(--detail);
 }
 
 .article-body table {
@@ -160,6 +158,6 @@
 
 .article-body :is(th, td) {
   padding: 0.4rem 0.75rem;
-  border: 1px solid #cbd7d8;
+  border: 1px solid var(--line);
   text-align: left;
 }
